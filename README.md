@@ -6,11 +6,13 @@ I enjoy exploring data, understanding how systems work, and turning real-world p
 
 ## Featured projects
 
-| Project | Focus | Technologies |
-| --- | --- | --- |
-| [Atlantic US Top 50 — Playlist Intelligence](https://github.com/Yash-Agarwal20/Atlantic-US-Top50-Playlist-Analysis) | Exploratory data analysis, chart-performance trends and interactive visualizations | Python, pandas, Plotly, Streamlit |
-| [EduPro — Learner Insights & Recommendation System](https://github.com/Yash-Agarwal20/EduPro-Learner-Insights-Recommendation-System) | Unified Mentor internship project: learner segmentation and personalized course ranking | Python, pandas, Streamlit |
-| [VyaparSetu](https://github.com/Yash-Agarwal20/VyaparSetu) | Retail operations, customer credit, staff attendance and salary, supplier workflows and reporting | React, Node.js, Express, MongoDB, OCR |
+| Project | Focus | Technologies | Live demo |
+| --- | --- | --- | --- |
+| [Atlantic US Top 50 — Playlist Intelligence](https://github.com/Yash-Agarwal20/Atlantic-US-Top50-Playlist-Analysis) | Exploratory data analysis, chart-performance trends and interactive visualizations | Python, pandas, Plotly, Streamlit | [Open demo](https://atlantic-us-top50-playlist-analysis-k46vm2bxfwgexbcimejmd6.streamlit.app/) |
+| [EduPro — Learner Insights & Recommendation System](https://github.com/Yash-Agarwal20/EduPro-Learner-Insights-Recommendation-System) | Unified Mentor internship project: learner segmentation and personalized course ranking | Python, pandas, Streamlit | [Open demo](https://edupro-learner-insights-recommendation-system-9ms39eh8epdnkbyg.streamlit.app/) |
+| [VyaparSetu](https://github.com/Yash-Agarwal20/VyaparSetu) | Retail operations, customer credit, staff attendance and salary, supplier workflows and reporting | React, Node.js, Express, MongoDB, OCR | — |
+
+**Additional project:** [Loan Approval Prediction](https://github.com/Yash-Agarwal20/loan-approval-app) — educational ML inference demonstration · [Open demo](https://loan-approval-app-fws646gfm834mwopk4uzxe.streamlit.app/)
 
 ## Technical toolkit
 
