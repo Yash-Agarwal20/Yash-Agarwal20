@@ -10,7 +10,7 @@ I enjoy exploring data, understanding how systems work, and turning real-world p
 | --- | --- | --- | --- |
 | [Atlantic US Top 50 — Playlist Intelligence](https://github.com/Yash-Agarwal20/Atlantic-US-Top50-Playlist-Analysis) | Exploratory data analysis, chart-performance trends and interactive visualizations | Python, pandas, Plotly, Streamlit | [Open demo](https://atlantic-us-top50-playlist-analysis-k46vm2bxfwgexbcimejmd6.streamlit.app/) |
 | [EduPro — Learner Insights & Recommendation System](https://github.com/Yash-Agarwal20/EduPro-Learner-Insights-Recommendation-System) | Unified Mentor internship project: learner segmentation and personalized course ranking | Python, pandas, Streamlit | [Open demo](https://edupro-learner-insights-recommendation-system-9ms39eh8epdnkbyg.streamlit.app/) |
-| [VyaparSetu](https://github.com/Yash-Agarwal20/VyaparSetu) | Retail operations tailored to a seed and crop-care shop, with an isolated demo workspace | React, Node.js, Express, MongoDB, OCR | [Open demo login](https://vyaparsetu1.netlify.app) (demo credentials required) |
+| [VyaparSetu](https://github.com/Yash-Agarwal20/VyaparSetu) | Retail operations tailored to a seed and crop-care shop, with an isolated demo workspace | React, Node.js, Express, MongoDB, OCR | [Try interactive demo](https://vyaparsetu1.netlify.app) (public demo login available in app) |
 
 **Additional project:** [Loan Approval Prediction](https://github.com/Yash-Agarwal20/loan-approval-app) — educational ML inference demonstration · [Open demo](https://loan-approval-app-fws646gfm834mwopk4uzxe.streamlit.app/)
 
